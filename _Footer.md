@@ -1,0 +1,1 @@
+GMP is unofficial and not recognised by SEBI, NSE or BSE. Nothing here is investment advice. · [Dashboard](https://djsoni99-ux.github.io/ipo-gmp-dashboard/) · [Repository](https://github.com/djsoni99-ux/ipo-gmp-dashboard)
